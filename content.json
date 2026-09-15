@@ -1,0 +1,108 @@
+{
+  "draft": false,
+  "name": "Qingshan Li",
+  "nativeName": "",
+  "handle": "RobotPeak",
+  "role": "Joint Ph.D. Student · Computer Science",
+  "affiliation": "Beihang University",
+  "affiliationUrl": "https://www.buaa.edu.cn/",
+  "location": "Beijing, China",
+  "github": "https://github.com/RobotPeak",
+  "email": "",
+  "scholar": "",
+  "cv": "",
+  "avatar": "https://avatars.githubusercontent.com/u/91076261?v=4",
+  "about": [
+    "I am Qingshan Li, a Ph.D. student in Computer Science at Beihang University, jointly trained with Shanghai AI Laboratory, starting in 2026.",
+    "I am pursuing a combined master’s and doctoral program at Beihang University, with my master’s studies in Electronic Information in Hangzhou (2025–2026). I received my bachelor’s degree in Robotics Engineering from Northeastern University in Shenyang."
+  ],
+  "interests": [
+    "Embodied AI",
+    "Agent RSI",
+    "3D / 4D Vision"
+  ],
+  "news": [],
+  "publications": [],
+  "projects": [],
+  "education": [
+    {
+      "date": "2026.09-",
+      "title": "Ph.D. in Computer Science",
+      "organization": "Beihang University · Beijing, China",
+      "description": "Combined master’s and doctoral program; joint doctoral training with Shanghai AI Laboratory",
+      "institution": "beihang"
+    },
+    {
+      "date": "2025.09-2026.06",
+      "title": "Master’s in Electronic Information",
+      "organization": "Beihang University · Hangzhou, China",
+      "description": "Combined master’s and doctoral program",
+      "institution": "beihang"
+    },
+    {
+      "date": "2021.09-2025.06",
+      "title": "Bachelor’s in Robotics Engineering",
+      "organization": "Northeastern University · Shenyang, China",
+      "description": "",
+      "institution": "northeastern"
+    }
+  ],
+  "experience": [],
+  "awards": [
+    {
+      "title": "1st Prize",
+      "organization": "RoboCup Rescue Simulation",
+      "date": "2023",
+      "role": "Team Captain"
+    },
+    {
+      "title": "1st Prize",
+      "organization": "Global Campus Artificial Intelligence Algorithm Elite Competition — Algorithm Challenge",
+      "originalName": "全球校园人工智能算法精英大赛 · 算法挑战赛",
+      "date": "2023",
+      "role": "Team Captain"
+    }
+  ],
+  "showEmptyWork": true,
+  "jointAffiliation": "Shanghai AI Laboratory",
+  "advisors": [
+    {
+      "name": "Linjiang Huang",
+      "affiliation": "",
+      "url": "https://scholar.google.com/citations?user=j5rBSw0AAAAJ"
+    },
+    {
+      "name": "Xia Hu",
+      "affiliation": "Shanghai AI Laboratory",
+      "url": "https://scholar.google.com/citations?user=pcCS60IAAAAJ&hl=en"
+    },
+    {
+      "name": "Si Liu",
+      "affiliation": "Beihang University",
+      "url": "https://scholar.google.com/citations?user=-QtVtNEAAAAJ&hl=en"
+    }
+  ],
+  "institutions": {
+    "beihang": {
+      "name": "Beihang University",
+      "url": "https://www.buaa.edu.cn/",
+      "logo": "assets/logos/beihang-emblem.png",
+      "darkBackground": false
+    },
+    "shanghai-ai": {
+      "name": "Shanghai AI Laboratory",
+      "url": "https://www.shlab.org.cn/",
+      "logo": "assets/logos/shanghai-ai.webp",
+      "darkBackground": true
+    },
+    "northeastern": {
+      "name": "Northeastern University",
+      "url": "https://www.neu.edu.cn/",
+      "logo": "assets/logos/northeastern.png",
+      "darkBackground": false
+    }
+  },
+  "affiliationLogos": [],
+  "blog": [],
+  "jointAffiliationUrl": "https://www.shlab.org.cn/"
+}

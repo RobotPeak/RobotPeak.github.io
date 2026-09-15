@@ -1,0 +1,11 @@
+__pycache__/
+output/
+.playwright-cli/
+.sites-runtime/
+node_modules/
+
+# Local planning and reference-only assets
+task_plan.md
+findings.md
+progress.md
+assets/logos/
