@@ -29,9 +29,8 @@
       "authors": "Qingshan Li, Wenbo Li, King Man Tam, Bohao Zhang, Mingde Yao, Wenge Rong, Si Liu, Linjiang Huang",
       "venue": "ICLR 2027 (Under Review)",
       "year": "2026",
-      "video": "assets/papers/anyspacetime.mp4",
-      "poster": "assets/papers/anyspacetime-poster.jpg",
-      "imageAlt": "AnySpaceTime spacetime novel view synthesis demo",
+      "image": "assets/papers/anyspacetime-teaser.webp",
+      "imageAlt": "AnySpaceTime teaser figure",
       "description": "A unified latent-based feed-forward framework for spacetime novel view synthesis from arbitrary monocular, synchronous, or asynchronous multi-view observations using pure RGB supervision.",
       "links": {
         "arXiv": "https://arxiv.org/abs/2612.04781",

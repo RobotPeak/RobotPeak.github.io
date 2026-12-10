@@ -90,7 +90,7 @@ def main():
                     poster = f' poster="{url(x["poster"])}"' if x.get('poster') else ''
                     media = f'<video class="work-media" src="{url(x["video"])}"{poster} autoplay loop muted playsinline preload="metadata" aria-label="{e(x.get("imageAlt", x["title"]))}"></video>'
                 elif x.get('image'):
-                    media = f'<img class="work-media work-image" src="{url(x["image"])}" alt="{e(x.get("imageAlt", x["title"]))}" loading="lazy" width="240" height="160">'
+                    media = f'<img class="work-image" src="{url(x["image"])}" alt="{e(x.get("imageAlt", x["title"]))}" loading="lazy">'
                 if media and x.get('links', {}).get('Project Page'):
                     media = f'<a class="work-media-link" href="{url(x["links"]["Project Page"])}" target="_blank" rel="noopener noreferrer" aria-label="{e(x["title"])} project page">{media}</a>'
                 links = ''.join(link(v, k, 'work-link') for k, v in x.get('links', {}).items() if v)
@@ -135,7 +135,7 @@ def main():
   <meta name="description" content="{e(description)}">{robots}
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=2">
   <script src="assets/theme.js"></script><script src="assets/main.js" defer></script>
 </head>
 <body>
