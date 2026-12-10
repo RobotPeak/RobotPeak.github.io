@@ -85,7 +85,14 @@ def main():
                 content = f'<ul class="timeline background-list">{items}</ul>'
         elif key in ('publication', 'project'):
             for x in entries:
-                image = f'<img class="work-image" src="{url(x["image"])}" alt="{e(x.get("imageAlt", x["title"]))}" loading="lazy" width="240" height="160">' if x.get('image') else ''
+                media = ''
+                if x.get('video'):
+                    poster = f' poster="{url(x["poster"])}"' if x.get('poster') else ''
+                    media = f'<video class="work-media" src="{url(x["video"])}"{poster} autoplay loop muted playsinline preload="metadata" aria-label="{e(x.get("imageAlt", x["title"]))}"></video>'
+                elif x.get('image'):
+                    media = f'<img class="work-media work-image" src="{url(x["image"])}" alt="{e(x.get("imageAlt", x["title"]))}" loading="lazy" width="240" height="160">'
+                if media and x.get('links', {}).get('Project Page'):
+                    media = f'<a class="work-media-link" href="{url(x["links"]["Project Page"])}" target="_blank" rel="noopener noreferrer" aria-label="{e(x["title"])} project page">{media}</a>'
                 links = ''.join(link(v, k, 'work-link') for k, v in x.get('links', {}).items() if v)
                 authors = ''
                 if x.get('authors'):
@@ -95,7 +102,7 @@ def main():
                 venue = f'<p class="venue">{e(x["venue"])}</p>' if x.get('venue') else ''
                 abstract = f'<details><summary>Abstract</summary><p>{e(x["abstract"])}</p></details>' if x.get('abstract') else ''
                 year = f'<span class="work-type">{e(x["year"])}</span>' if x.get('year') else ''
-                content += f'<article class="work {"has-image" if image else ""}">{image}<div>{year}<h3>{e(x["title"])}</h3>{authors}{venue}<p>{e(x.get("description", ""))}</p><div class="work-links">{links}</div>{abstract}</div></article>'
+                content += f'<article class="work {"has-image" if media else ""}">{media}<div>{year}<h3>{e(x["title"])}</h3>{authors}{venue}<p>{e(x.get("description", ""))}</p><div class="work-links">{links}</div>{abstract}</div></article>'
         elif key == 'honor':
             items = ''
             for x in entries:
