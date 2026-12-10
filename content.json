@@ -8,7 +8,7 @@
   "affiliationUrl": "https://www.buaa.edu.cn/",
   "location": "Beijing, China",
   "github": "https://github.com/RobotPeak",
-  "email": "",
+  "email": "castlepeak@buaa.edu.cn",
   "scholar": "",
   "cv": "",
   "avatar": "https://avatars.githubusercontent.com/u/91076261?v=4",
@@ -17,12 +17,27 @@
     "I am pursuing a combined master’s and doctoral program at Beihang University, with my master’s studies in Electronic Information in Hangzhou (2025–2026). I received my bachelor’s degree in Robotics Engineering from Northeastern University in Shenyang."
   ],
   "interests": [
-    "Embodied AI",
+    "3D / 4D Scene Reconstruction & Generation",
+    "Video Generation",
     "Agent RSI",
-    "3D / 4D Vision"
+    "Agentic Robot"
   ],
   "news": [],
-  "publications": [],
+  "publications": [
+    {
+      "title": "AnySpaceTime: Feed-Forward Spacetime Novel View Synthesis from Arbitrary Observations",
+      "authors": "Qingshan Li, Wenbo Li, King Man Tam, Bohao Zhang, Mingde Yao, Wenge Rong, Si Liu, Linjiang Huang",
+      "venue": "ICLR 2027 (Under Review)",
+      "year": "2026",
+      "description": "A unified latent-based feed-forward framework for spacetime novel view synthesis from arbitrary monocular, synchronous, or asynchronous multi-view observations using pure RGB supervision.",
+      "links": {
+        "arXiv": "https://arxiv.org/abs/2612.04781",
+        "Project Page": "https://robotpeak.github.io/AnySpaceTime/",
+        "Code": "https://github.com/RobotPeak/AnySpaceTime",
+        "Model": "https://huggingface.co/CastlePeak/AnySpaceTime"
+      }
+    }
+  ],
   "projects": [],
   "education": [
     {
@@ -63,7 +78,7 @@
       "role": "Team Captain"
     }
   ],
-  "showEmptyWork": true,
+  "showEmptyWork": false,
   "jointAffiliation": "Shanghai AI Laboratory",
   "advisors": [
     {

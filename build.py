@@ -87,7 +87,11 @@ def main():
             for x in entries:
                 image = f'<img class="work-image" src="{url(x["image"])}" alt="{e(x.get("imageAlt", x["title"]))}" loading="lazy" width="240" height="160">' if x.get('image') else ''
                 links = ''.join(link(v, k, 'work-link') for k, v in x.get('links', {}).items() if v)
-                authors = f'<p class="authors">{e(x["authors"])}</p>' if x.get('authors') else ''
+                authors = ''
+                if x.get('authors'):
+                    self_name = d['name']
+                    authors_html = f'<strong>{e(self_name)}</strong>'.join(e(part) for part in str(x['authors']).split(self_name))
+                    authors = f'<p class="authors">{authors_html}</p>'
                 venue = f'<p class="venue">{e(x["venue"])}</p>' if x.get('venue') else ''
                 abstract = f'<details><summary>Abstract</summary><p>{e(x["abstract"])}</p></details>' if x.get('abstract') else ''
                 year = f'<span class="work-type">{e(x["year"])}</span>' if x.get('year') else ''
@@ -106,6 +110,8 @@ def main():
                 date = f'<time>{e(x["date"])}</time>' if x.get('date') else ''
                 content += f'<article class="blog-entry">{date}<h3>{heading}</h3><p>{e(x.get("description", ""))}</p></article>'
         if not content:
+            if not d.get('showEmptyWork', False):
+                continue
             content = '<p class="section-empty">Updates to follow.</p>'
         body += section(key, title, '', content)
         sections.append((key, title))
