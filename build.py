@@ -101,8 +101,7 @@ def main():
                     authors = f'<p class="authors">{authors_html}</p>'
                 venue = f'<p class="venue">{e(x["venue"])}</p>' if x.get('venue') else ''
                 abstract = f'<details><summary>Abstract</summary><p>{e(x["abstract"])}</p></details>' if x.get('abstract') else ''
-                year = f'<span class="work-type">{e(x["year"])}</span>' if x.get('year') else ''
-                content += f'<article class="work {"has-image" if media else ""}">{media}<div>{year}<h3>{e(x["title"])}</h3>{authors}{venue}<p>{e(x.get("description", ""))}</p><div class="work-links">{links}</div>{abstract}</div></article>'
+                content += f'<article class="work {"has-image" if media else ""}">{media}<div class="work-body"><h3>{e(x["title"])}</h3>{authors}{venue}<p class="work-desc">{e(x.get("description", ""))}</p><div class="work-links">{links}</div>{abstract}</div></article>'
         elif key == 'honor':
             items = ''
             for x in entries:
@@ -135,7 +134,7 @@ def main():
   <meta name="description" content="{e(description)}">{robots}
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=2">
+  <link rel="stylesheet" href="assets/style.css?v=3">
   <script src="assets/theme.js"></script><script src="assets/main.js" defer></script>
 </head>
 <body>
